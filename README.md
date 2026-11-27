@@ -1,9 +1,6 @@
 <div align="center">
-
 <h1>Shravani Suryawanshi</h1>
-
 **AI & Data Science  ·  Machine Learning  ·  Analytical Systems**
-
 <p>
   <a href="https://www.linkedin.com/in/shravani-suryavanshi-ba7268305/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" />
