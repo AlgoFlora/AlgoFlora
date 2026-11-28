@@ -128,3 +128,14 @@ This project is licensed under the MIT License. See the [LICENSE](LICENSE) file 
 - Clean and modular codebase
 - Well-documented functions
 - Easy to extend and maintain
+
+
+---
+
+## Installation
+
+```bash
+git clone https://github.com/AlgoFlora/AlgoFlora.git
+cd AlgoFlora
+pip install -r requirements.txt
+```
