@@ -4,7 +4,7 @@
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=15&duration=3200&pause=800&color=9471D4&center=true&vCenter=true&width=740&lines=algoflora.+%E2%9C%BF+where+logic+blooms;AI+%26+Software+Engineer+%E2%9C%BF;Turning+constraints+into+elegant+solutions;Growing+through+open+source+%E2%80%94+one+commit+at+a+time;GSoC+aspirant+%7C+Always+learning+%7C+Always+building)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=15&duration=3200&pause=800&color=9471D4&center=true&vCenter=true&width=740&lines=AI+%26+Software+Engineer+%E2%9C%BF;Turning+constraints+into+elegant+solutions;Growing+through+open+source+%E2%80%94+one+commit+at+a+time;GSoC+aspirant+%7C+Always+learning+%7C+Always+building)](https://git.io/typing-svg)
 
 ![Views](https://komarev.com/ghpvc/?username=AlgoFlora&color=9471D4&style=flat-square&label=views)&nbsp;
 [![Followers](https://img.shields.io/github/followers/AlgoFlora?style=flat-square&color=D6BCFA&labelColor=21172E&label=followers)](https://github.com/AlgoFlora)&nbsp;
