@@ -93,3 +93,13 @@ We welcome contributions! Here is how to get started:
 
 Please ensure your code is clean and well documented before submitting.
 
+
+
+---
+
+## Acknowledgements
+
+Special thanks to all contributors and collaborators who have helped shape this project.
+
+> *Built with passion, curiosity, and community.*
+
