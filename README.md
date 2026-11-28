@@ -103,3 +103,10 @@ Special thanks to all contributors and collaborators who have helped shape this 
 
 > *Built with passion, curiosity, and community.*
 
+
+
+---
+
+## License
+
+This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
