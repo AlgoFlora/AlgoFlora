@@ -178,3 +178,10 @@ A: Yes! Check the Contributing section above.
 ## Contact
 
 Have questions? Feel free to open an [issue](https://github.com/AlgoFlora/AlgoFlora/issues) or reach out via GitHub.
+
+
+---
+
+## Code Style
+
+This project follows [PEP 8](https://pep8.org/) coding conventions. Please ensure your contributions adhere to these standards.
