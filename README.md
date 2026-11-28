@@ -42,7 +42,7 @@ const algoflora = {
   focus    : ["Machine Learning", "System Design", "Open Source"],
   learning : ["Distributed Systems", "GSoC pathways", "RAG pipelines"],
   building : "intelligent systems at the edge of AI & IoT",
-  next     : "Google Summer of Code 2025  ✿",
+  next     : "Google Summer of Code 2027  ✿",
   belief   : "every algorithm tells a story",
 };
 ```
