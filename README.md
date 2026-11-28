@@ -77,7 +77,6 @@ const algoflora = {
 | | |
 |:---|:---|
 | 🔬 &nbsp;**Engineering** | Intelligent systems at the intersection of AI, IoT & human experience |
-| 🌱 &nbsp;**Growing into** | Open source contribution — GSoC 2025 on the horizon |
 | 📖 &nbsp;**Deep-diving** | Constraint optimization &nbsp;·&nbsp; RAG pipelines &nbsp;·&nbsp; Distributed systems |
 | 🤝 &nbsp;**Open to** | Collaboration on AI/ML, backend engineering & impactful open-source |
 | ✦ &nbsp;**Philosophy** | *Write code that future-you will thank present-you for* |
