@@ -185,3 +185,16 @@ Have questions? Feel free to open an [issue](https://github.com/AlgoFlora/AlgoFl
 ## Code Style
 
 This project follows [PEP 8](https://pep8.org/) coding conventions. Please ensure your contributions adhere to these standards.
+
+
+---
+
+## Testing
+
+To run tests:
+
+```bash
+python -m pytest tests/
+```
+
+All new features should include appropriate test coverage.
