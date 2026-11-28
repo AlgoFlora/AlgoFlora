@@ -110,3 +110,12 @@ Special thanks to all contributors and collaborators who have helped shape this 
 ## License
 
 This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
+
+
+---
+
+## Tech Stack
+
+- **Language:** Python
+- **Framework:** Streamlit
+- **Tools:** GitHub Actions, Git
