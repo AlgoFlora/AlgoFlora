@@ -212,3 +212,10 @@ If you discover a security vulnerability, please open a private issue or contact
 ## Support
 
 If you find this project helpful, consider giving it a ⭐ star on GitHub — it means a lot!
+
+
+---
+
+## Changelog
+
+See [CHANGELOG.md](CHANGELOG.md) for a list of changes and version history.
