@@ -1,6 +1,3 @@
-<div align="center">
-  <img src="https://raw.githubusercontent.com/AlgoFlora/AlgoFlora/main/assets/hero_butterfly.jpg" alt="algoflora — where logic blooms" width="100%" style="border-radius: 14px; margin-bottom: 12px;"/>
-</div>
 
 <div align="center">
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D0B14,25:21172E,60:9471D4,100:D6BCFA&height=270&section=header&text=algoflora.&fontSize=88&fontColor=F4EFF8&desc=%E2%9C%BF%20where%20logic%20blooms%20%E2%9C%BF&descSize=21&descColor=E8A5C5&animation=fadeIn&fontAlignY=43&descAlignY=66" width="100%"/>
