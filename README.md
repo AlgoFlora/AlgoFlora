@@ -160,3 +160,14 @@ python main.py
 - [ ] Add unit tests
 - [ ] CI/CD pipeline
 - [ ] Docker support
+
+
+---
+
+## FAQ
+
+**Q: How do I report a bug?**
+A: Open an issue with a clear description and steps to reproduce.
+
+**Q: Can I contribute?**
+A: Yes! Check the Contributing section above.
