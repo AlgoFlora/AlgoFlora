@@ -112,3 +112,17 @@ Hi, I'm **Shravani Suryawanshi** — an AI & Data Science undergraduate focused 
 <div align="center">
   <b>Let's Connect</b> — <a href="mailto:shravanisurya0208@gmail.com">shravanisurya0208@gmail.com</a> · <a href="https://www.linkedin.com/in/shravani-suryavanshi-ba7268305/">LinkedIn</a> · <a href="https://github.com/AlgoFlora">GitHub</a>
 </div>
+
+
+---
+
+## 📌 Project Highlights
+
+> This section was added as part of routine documentation maintenance.
+
+| Area | Status |
+|------|--------|
+| Documentation | ✅ Active |
+| Codebase | ✅ Maintained |
+| Issues | ✅ Tracked |
+
