@@ -150,3 +150,13 @@ Run the main script:
 ```bash
 python main.py
 ```
+
+
+---
+
+## Roadmap
+
+- [x] Initial release
+- [ ] Add unit tests
+- [ ] CI/CD pipeline
+- [ ] Docker support
