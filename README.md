@@ -126,3 +126,19 @@ Hi, I'm **Shravani Suryawanshi** — an AI & Data Science undergraduate focused 
 | Codebase | ✅ Maintained |
 | Issues | ✅ Tracked |
 
+
+
+---
+
+## Contributing
+
+We welcome contributions! Here is how to get started:
+
+1. **Fork** this repository
+2. **Create** a feature branch (`git checkout -b feature/your-feature`)
+3. **Commit** your changes with clear messages
+4. **Push** to your branch (`git push origin feature/your-feature`)
+5. **Open** a Pull Request
+
+Please ensure your code is clean and well documented before submitting.
+
