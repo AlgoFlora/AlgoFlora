@@ -219,3 +219,8 @@ If you find this project helpful, consider giving it a ⭐ star on GitHub — it
 ## Changelog
 
 See [CHANGELOG.md](CHANGELOG.md) for a list of changes and version history.
+
+
+---
+
+*Made with ❤️ by [AlgoFlora](https://github.com/AlgoFlora)*
