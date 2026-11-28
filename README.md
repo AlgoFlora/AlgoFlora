@@ -198,3 +198,10 @@ python -m pytest tests/
 ```
 
 All new features should include appropriate test coverage.
+
+
+---
+
+## Security
+
+If you discover a security vulnerability, please open a private issue or contact the maintainer directly. Do not disclose publicly until resolved.
