@@ -1,21 +1,16 @@
-
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D0B14,25:21172E,60:9471D4,100:D6BCFA&height=270&section=header&text=algoflora.&fontSize=88&fontColor=F4EFF8&desc=%E2%9C%BF%20where%20logic%20blooms%20%E2%9C%BF&descSize=21&descColor=E8A5C5&animation=fadeIn&fontAlignY=43&descAlignY=66" width="100%"/>
+  <img src="https://raw.githubusercontent.com/AlgoFlora/AlgoFlora/main/assets/banner.jpg" alt="algoflora — where logic blooms" width="100%"/>
 </div>
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=15&duration=3500&pause=900&color=9471D4&center=true&vCenter=true&width=740&lines=AI+%26+Software+Engineer+%E2%9C%BF;Turning+constraints+into+elegant+solutions;Growing+through+open+source+%E2%80%94+one+commit+at+a+time;GSoC+aspirant+%7C+Always+learning+%7C+Always+building;Where+algorithms+meet+imagination)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=15&duration=3200&pause=800&color=9471D4&center=true&vCenter=true&width=740&lines=algoflora.+%E2%9C%BF+where+logic+blooms;AI+%26+Software+Engineer+%E2%9C%BF;Turning+constraints+into+elegant+solutions;Growing+through+open+source+%E2%80%94+one+commit+at+a+time;GSoC+aspirant+%7C+Always+learning+%7C+Always+building)](https://git.io/typing-svg)
 
-<br>
-
-![Profile Views](https://komarev.com/ghpvc/?username=AlgoFlora&color=9471D4&style=flat-square&label=profile+views)&nbsp;
+![Views](https://komarev.com/ghpvc/?username=AlgoFlora&color=9471D4&style=flat-square&label=views)&nbsp;
 [![Followers](https://img.shields.io/github/followers/AlgoFlora?style=flat-square&color=D6BCFA&labelColor=21172E&label=followers)](https://github.com/AlgoFlora)&nbsp;
-[![Stars](https://img.shields.io/github/stars/AlgoFlora?style=flat-square&color=E8A5C5&labelColor=21172E&label=total+stars)](https://github.com/AlgoFlora)
+[![Stars](https://img.shields.io/github/stars/AlgoFlora?style=flat-square&color=E8A5C5&labelColor=21172E&label=stars)](https://github.com/AlgoFlora)
 
 </div>
-
-<br>
 
 ---
 
@@ -229,24 +224,6 @@ const techStack = {
 </table>
 </div>
 </div>
-
-<br>
-
-<!-- ░░ CONTRIBUTION SNAKE ░░ -->
-<div align="center">
-<h2>✿ &nbsp;contribution bloom</h2>
-<p><sub>watch the garden grow in iris purple</sub></p>
-</div>
-
-<div align="center">
-  <a href="https://github.com/AlgoFlora">
-    <img src="https://ghchart.rshah.org/9471D4/AlgoFlora" alt="AlgoFlora's Purple Contribution Graph" width="96%"/>
-  </a>
-</div>
-
-<br>
-
-<img src="https://raw.githubusercontent.com/HiradEmami/readme-ux-kit/master/assets/dividers/animated/unique_effects/divider_cyber_cycle_mirrored.svg" width="100%"/>
 
 <br>
 
