@@ -205,3 +205,10 @@ All new features should include appropriate test coverage.
 ## Security
 
 If you discover a security vulnerability, please open a private issue or contact the maintainer directly. Do not disclose publicly until resolved.
+
+
+---
+
+## Support
+
+If you find this project helpful, consider giving it a ⭐ star on GitHub — it means a lot!
