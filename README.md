@@ -119,3 +119,12 @@ This project is licensed under the MIT License. See the [LICENSE](LICENSE) file 
 - **Language:** Python
 - **Framework:** Streamlit
 - **Tools:** GitHub Actions, Git
+
+
+---
+
+## Features
+
+- Clean and modular codebase
+- Well-documented functions
+- Easy to extend and maintain
