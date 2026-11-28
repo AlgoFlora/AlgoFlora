@@ -213,7 +213,20 @@ const techStack = {
 <br>
 
 <div align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=AlgoFlora&bg_color=0D0B14&color=D6BCFA&line=9471D4&point=E8A5C5&area=true&hide_border=true&area_color=21172E" width="96%"/>
+<div align="center">
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=AlgoFlora&theme=dracula" width="96%"/>
+</div>
+
+<br>
+
+<div align="center">
+<table>
+<tr>
+<td align="center"><img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=AlgoFlora&theme=dracula" width="370"/></td>
+<td align="center"><img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=AlgoFlora&theme=dracula" width="370"/></td>
+</tr>
+</table>
+</div>
 </div>
 
 <br>
