@@ -139,3 +139,14 @@ git clone https://github.com/AlgoFlora/AlgoFlora.git
 cd AlgoFlora
 pip install -r requirements.txt
 ```
+
+
+---
+
+## Usage
+
+Run the main script:
+
+```bash
+python main.py
+```
