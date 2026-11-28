@@ -171,3 +171,10 @@ A: Open an issue with a clear description and steps to reproduce.
 
 **Q: Can I contribute?**
 A: Yes! Check the Contributing section above.
+
+
+---
+
+## Contact
+
+Have questions? Feel free to open an [issue](https://github.com/AlgoFlora/AlgoFlora/issues) or reach out via GitHub.
