@@ -265,7 +265,7 @@ const techStack = {
 
 <div align="center">
 
-<a href="https://linkedin.com/in/algoflora">
+<a href="https://www.linkedin.com/in/shravani-suryavanshi-ba7268305/">
   <img src="https://img.shields.io/badge/LinkedIn-0D0B14?style=for-the-badge&logo=linkedin&logoColor=9471D4" alt="LinkedIn"/>
 </a>
 &nbsp;
@@ -273,7 +273,7 @@ const techStack = {
   <img src="https://img.shields.io/badge/GitHub-21172E?style=for-the-badge&logo=github&logoColor=D6BCFA" alt="GitHub"/>
 </a>
 &nbsp;
-<a href="mailto:algoflora@gmail.com">
+<a href="mailto:shravanisurya0208@gmail.com">
   <img src="https://img.shields.io/badge/Email-0D0B14?style=for-the-badge&logo=gmail&logoColor=E8A5C5" alt="Email"/>
 </a>
 
